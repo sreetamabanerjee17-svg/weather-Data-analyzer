@@ -68,7 +68,7 @@ This project demonstrates how Python can be used to collect, process, and analyz
 
 Author
 
-Student Name: Your Name
+Student Name: Sreetama Banerjee
 
 Department: Computer Science and Engineering
 
